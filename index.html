@@ -1,11 +1,166 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fa" dir="rtl">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=\, initial-scale=1.0">
-    <title>Document</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>آرتیست سیاه‌قلم | نمونه کارها</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-    <h1>art</h1>
+    <!-- Welcome Screen -->
+    <div id="welcome-screen">
+        <div class="welcome-content">
+            <div class="welcome-logo">
+                <span>S</span>
+            </div>
+            <h1 class="welcome-title">خوش آمدید</h1>
+            <p class="welcome-subtitle">دنیای سیاه‌قلم</p>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <a href="#hero" class="nav-logo">سیاه‌قلم</a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#hero">خانه</a></li>
+            <li><a href="#gallery">گالری</a></li>
+            <li><a href="#about">درباره</a></li>
+            <li><a href="#contact">تماس</a></li>
+        </ul>
+        <button class="menu-toggle" id="menuToggle" aria-label="منو">☰</button>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+        <div class="hero-content" id="heroContent">
+            <span class="hero-tag">هنر سیاه‌قلم</span>
+            <h1>خطوط <span>سیاه</span>،<br>احساسات <span>عمیق</span></h1>
+            <p>مجموعه‌ای از آثار دست‌کشیده با قلم و جوهر سیاه؛ جایی که سادگی، عمق و زیبایی با هم ملاقات می‌کنند.</p>
+            <div>
+                <a href="#gallery" class="btn">مشاهده آثار</a>
+                <a href="#contact" class="btn btn-outline">تماس با من</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section" id="gallery">
+        <div class="section-header">
+            <h2>گالری آثار</h2>
+            <p>هر خط داستانی دارد. روی هر اثر کلیک کنید تا آن را در اندازه کامل ببینید.</p>
+        </div>
+        <div class="gallery-grid" id="galleryGrid">
+            <!-- Items injected by JS -->
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+        <div class="about">
+            <div class="about-image">
+                <img src="img/photo_1346829120879831247_c.jpg" alt="هنرمند در حال کار" loading="lazy">
+            </div>
+            <div class="about-content">
+                <h2>درباره هنرمند</h2>
+                <p>من یک هنرمند سیاه‌قلم هستم که با ترکیب خطوط دقیق و سایه‌پردازی‌های ظریف، لحظات و احساسات را روی کاغذ ثبت می‌کنم.</p>
+                <p>هر اثر حاصل ساعت‌ها تمرکز و عشق به جزئیات است. از پرتره‌های واقع‌گرایانه تا مناظر خیالی، همه چیز با جوهر سیاه و قلم خلق می‌شود.</p>
+                <div class="stats">
+                    <div class="stat">
+                        <h3>+120</h3>
+                        <span>اثر خلق‌شده</span>
+                    </div>
+                    <div class="stat">
+                        <h3>15</h3>
+                        <span>سال تجربه</span>
+                    </div>
+                    <div class="stat">
+                        <h3>+40</h3>
+                        <span>نمایشگاه</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+        <div class="section-header">
+            <h2>راه‌های ارتباطی</h2>
+            <p>برای سفارش اثر سفارشی یا همکاری با من در تماس باشید.</p>
+        </div>
+        <div class="contact-grid">
+            <div class="contact-info">
+                <a href="mailto:artist@example.com" class="contact-card">
+                    <div class="contact-icon">✉</div>
+                    <div>
+                        <h4>ایمیل</h4>
+                        <p>sanazsadoghi@gmail.com</p>
+                    </div>
+                </a>
+                <a href="https://instagram.com" target="_blank" rel="noopener" class="contact-card">
+                    <div class="contact-icon">📷</div>
+                    <div>
+                        <h4>اینستاگرام</h4>
+                        <p>sanaz.s.art@</p>
+                    </div>
+                </a>
+                <a href="https://t.me" target="_blank" rel="noopener" class="contact-card">
+                    <div class="contact-icon">✈</div>
+                    <div>
+                        <h4>تلگرام</h4>
+                        <p>...@</p>
+                    </div>
+                </a>
+                <a href="tel:+989120000000" class="contact-card">
+                    <div class="contact-icon">📱</div>
+                    <div>
+                        <h4>تلفن</h4>
+                        <p>09396791364</p>
+                    </div>
+                </a>
+            </div>
+            <form class="contact-form" id="contactForm" onsubmit="handleSubmit(event)">
+                <div class="form-group">
+                    <label for="name">نام شما</label>
+                    <input type="text" id="name" name="name" required placeholder="نام کامل">
+                </div>
+                <div class="form-group">
+                    <label for="email">ایمیل</label>
+                    <input type="email" id="email" name="email" required placeholder="example@email.com">
+                </div>
+                <div class="form-group">
+                    <label for="message">پیام</label>
+                    <textarea id="message" name="message" required placeholder="درباره سفارش یا همکاری بنویسید..."></textarea>
+                </div>
+                <button type="submit" class="btn" style="width:100%; justify-content:center;">ارسال پیام</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>© ۱۴۰۴ — تمامی حقوق برای <a href="#">هنرمند سیاه‌قلم</a> محفوظ است.</p>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+        <button class="lightbox-close" id="lightboxClose" aria-label="بستن">×</button>
+        <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="قبلی">‹</button>
+        
+        <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="بعدی">›</button>
+        <div class="lightbox-content">
+            <img id="lightboxImg" src="" alt="">
+            <div class="lightbox-info">
+                <h3 id="lightboxTitle"></h3>
+            </div>
+        </div>
+    </div>
+    <script src="./script.js"></script>
 </body>
 </html>
